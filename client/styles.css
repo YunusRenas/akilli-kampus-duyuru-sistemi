@@ -499,6 +499,83 @@ h2 {
   color: var(--gray-700);
 }
 
+.students-section {
+  margin-top: 22px;
+}
+
+.student-count {
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: #edf7f2;
+  color: var(--green);
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.student-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.student-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid var(--gray-200);
+  border-radius: 8px;
+  background: #f9fbfd;
+}
+
+.student-avatar {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  background: var(--navy-900);
+  color: var(--white);
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.student-card h3 {
+  color: var(--navy-900);
+  font-size: 1rem;
+}
+
+.student-card p {
+  margin-top: 4px;
+  color: var(--gray-700);
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+
+.student-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.student-tags span {
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #e8eff8;
+  color: var(--blue);
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.observer-status {
+  grid-column: 1 / -1;
+  padding-top: 10px;
+  border-top: 1px solid var(--gray-200);
+  color: var(--green);
+  font-size: 0.78rem;
+}
+
 @media (max-width: 980px) {
   .app-shell {
     display: block;
@@ -524,7 +601,8 @@ h2 {
   }
 
   .hero-panel,
-  .content-grid {
+  .content-grid,
+  .student-grid {
     grid-template-columns: 1fr;
   }
 }
