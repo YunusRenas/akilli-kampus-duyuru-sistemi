@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: akilli-kampus-duyuru-sistemi
+    runtime: docker
+    plan: free
+    region: frankfurt
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /
+    autoDeployTrigger: commit

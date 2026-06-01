@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Akıllı Kampüs Duyuru Sistemi</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand">
+          <div class="brand-mark">BK</div>
+          <div class="brand-text">
+            <strong>Bakırçay</strong>
+            <span>Akıllı Kampüs</span>
+          </div>
+        </div>
+
+        <button class="collapse-button" id="collapseButton" type="button" aria-label="Menüyü daralt">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav-menu" aria-label="Ana menü">
+          <a class="nav-link active" href="#">
+            <span class="nav-icon">⌂</span>
+            <span class="nav-label">Ana Sayfa</span>
+          </a>
+          <a class="nav-link" href="admin.html">
+            <span class="nav-icon">▣</span>
+            <span class="nav-label">Duyuru Oluştur</span>
+          </a>
+          <a class="nav-link" href="#">
+            <span class="nav-icon">◌</span>
+            <span class="nav-label">Bildirim Ayarları</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-footer">
+          <span class="status-dot"></span>
+          <span class="nav-label">Sistem aktif</span>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Yönetim Paneli</p>
+            <h1>Akıllı Kampüs Duyuru Sistemi</h1>
+          </div>
+
+          <div class="topbar-actions">
+            <button class="icon-button" type="button" aria-label="Bildirimler">
+              <span class="notification-dot"></span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M18 16v-5a6 6 0 0 0-12 0v5l-2 2h16l-2-2Z"></path>
+                <path d="M9 20a3 3 0 0 0 6 0"></path>
+              </svg>
+            </button>
+
+            <div class="profile">
+              <img src="assets/profile.svg" alt="Kullanıcı profil fotoğrafı" />
+              <div>
+                <strong>Ayşe Demir</strong>
+                <span>Öğretim Görevlisi</span>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <section class="hero-panel">
+          <div>
+            <p class="eyebrow">Bugünkü Özet</p>
+            <h2>Kampüs duyuruları tek merkezden yönetiliyor.</h2>
+            <p>
+              Observer yapısı ile ilgili kullanıcılar anında haberdar edilir; Factory yapısı
+              duyuru ve bildirim tiplerini düzenli biçimde üretir.
+            </p>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <strong>12</strong>
+              <span>Aktif duyuru</span>
+            </div>
+            <div>
+              <strong>3</strong>
+              <span>Bildirim kanalı</span>
+            </div>
+            <div>
+              <strong>98%</strong>
+              <span>Ulaşım oranı</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-grid">
+          <div class="section-block announcements-block">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Observer Akışı</p>
+                <h2>Son Duyurular</h2>
+              </div>
+              <button class="primary-button" id="refreshButton" type="button">Duyuruları Yenile</button>
+            </div>
+
+            <div class="announcement-list" id="announcementList"></div>
+          </div>
+
+          <aside class="section-block side-panel">
+            <div class="section-heading compact">
+              <div>
+                <p class="eyebrow">Factory Pattern</p>
+                <h2>Bildirim Kanalları</h2>
+              </div>
+            </div>
+
+            <div class="factory-flow">
+              <div class="flow-node publisher">
+                <span>Duyuru Yayınlandı</span>
+                <strong>AnnouncementPublisher</strong>
+              </div>
+              <div class="flow-line"></div>
+              <div class="flow-node factory">
+                <span>Kanal Seçildi</span>
+                <strong>NotificationFactory</strong>
+              </div>
+              <div class="flow-line"></div>
+              <div class="channel-row">
+                <span>E-posta</span>
+                <span>SMS</span>
+                <span>Mobil</span>
+              </div>
+            </div>
+
+            <div class="settings-card">
+              <h3>Bildirim Tercihleri</h3>
+              <label>
+                <input type="checkbox" checked />
+                E-posta bildirimi
+              </label>
+              <label>
+                <input type="checkbox" checked />
+                Mobil bildirim
+              </label>
+              <label>
+                <input type="checkbox" />
+                SMS bildirimi
+              </label>
+            </div>
+          </aside>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
